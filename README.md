@@ -113,7 +113,7 @@ create a romantic 4 day itinerary for Vietnam
 ![Neo4j Travel Graph](Neo4j_Travel_Graph.png)  
 _Sample visualization of travel locations and relations in Neo4j._
 
-![Pinecone Vector Index](pinecone_index.png)  
+![Pinecone Vector Index](Pinecone_Index.png)  
 _Screenshot showing vectors indexed successfully in Pinecone dashboard._
 
 
